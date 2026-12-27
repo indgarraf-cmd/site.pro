@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Сайты и лендинги под ключ — быстро, понятно, по делу</title>
+<meta name="description" content="Разработка сайтов и лендингов для малого бизнеса: от 7 дней, от 15 000 ₽. Понятные цены, без бюрократии.">
+<style>
+  :root{
+    --bg:#0f1220; --card:#1a1f33; --accent:#5b8cff; --accent2:#9d6bff;
+    --text:#eef1fb; --muted:#9aa3c0; --radius:16px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Segoe UI',Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  section{padding:70px 0}
+  h1{font-size:clamp(30px,5vw,52px);line-height:1.15;font-weight:800}
+  h2{font-size:clamp(24px,4vw,36px);font-weight:800;margin-bottom:28px}
+  .muted{color:var(--muted)}
+  .btn{display:inline-block;padding:16px 34px;border-radius:12px;font-weight:700;font-size:17px;text-decoration:none;transition:.2s}
+  .btn-main{background:linear-gradient(90deg,var(--accent),var(--accent2));color:#fff}
+  .btn-main:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(91,140,255,.35)}
+  .btn-ghost{border:2px solid var(--accent);color:var(--text);margin-left:12px}
+  header{position:sticky;top:0;background:rgba(15,18,32,.9);backdrop-filter:blur(8px);z-index:10;border-bottom:1px solid #232845}
+  nav{display:flex;justify-content:space-between;align-items:center;padding:16px 0}
+  .logo{font-weight:800;font-size:20px}
+  .logo span{color:var(--accent)}
+  nav a.link{color:var(--muted);text-decoration:none;margin-left:24px;font-size:15px}
+  nav a.link:hover{color:#fff}
+  .hero{padding:90px 0;background:radial-gradient(800px 400px at 20% 0%,rgba(91,140,255,.15),transparent)}
+  .hero p.sub{font-size:20px;color:var(--muted);margin:20px 0 34px;max-width:640px}
+  .tags{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
+  .tag{background:var(--card);border:1px solid #2a3055;padding:8px 16px;border-radius:30px;font-size:14px;color:var(--muted)}
+  .grid{display:grid;gap:20px}
+  .g3{grid-template-columns:repeat(3,1fr)}
+  .g2{grid-template-columns:repeat(2,1fr)}
+  .card{background:var(--card);border:1px solid #262c4d;border-radius:var(--radius);padding:28px}
+  .card h3{font-size:20px;margin-bottom:10px}
+  .card .price{font-size:26px;font-weight:800;color:var(--accent);margin:14px 0 6px}
+  .card ul{list-style:none;margin-top:14px}
+  .card li{padding:6px 0;color:var(--muted);font-size:15px}
+  .card li::before{content:"✓ ";color:var(--accent);font-weight:700}
+  .card.pop{border-color:var(--accent);position:relative}
+  .badge{position:absolute;top:-12px;right:18px;background:var(--accent);color:#fff;font-size:12px;font-weight:700;padding:4px 12px;border-radius:20px}
+  .steps{counter-reset:s}
+  .step{position:relative;padding-left:64px;margin-bottom:28px}
+  .step::before{counter-increment:s;content:counter(s);position:absolute;left:0;top:0;width:44px;height:44px;border-radius:50%;background:linear-gradient(90deg,var(--accent),var(--accent2));display:flex;align-items:center;justify-content:center;font-weight:800;font-size:18px}
+  .step h3{font-size:18px;margin-bottom:6px}
+  .step p{color:var(--muted);font-size:15px}
+  .cta{background:linear-gradient(120deg,rgba(91,140,255,.12),rgba(157,107,255,.12));border:1px solid #2a3055;border-radius:20px;text-align:center;padding:56px 24px}
+  .cta .btns{margin-top:28px}
+  details{background:var(--card);border:1px solid #262c4d;border-radius:12px;padding:18px 22px;margin-bottom:12px;cursor:pointer}
+  summary{font-weight:700}
+  details p{color:var(--muted);margin-top:10px;font-size:15px}
+  footer{border-top:1px solid #232845;padding:32px 0;color:var(--muted);font-size:14px;text-align:center}
+  footer a{color:var(--accent);text-decoration:none}
+  @media(max-width:820px){
+    .g3,.g2{grid-template-columns:1fr}
+    nav a.link{display:none}
+    .btn-ghost{margin-left:0;margin-top:12px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <nav>
+      <div class="logo">Сайты<span>.</span>ПРО</div>
+      <div>
+        <a class="link" href="#services">Услуги</a>
+        <a class="link" href="#steps">Как работаем</a>
+        <a class="link" href="#faq">Вопросы</a>
+        <a class="btn btn-main" style="padding:10px 22px;font-size:15px" href="#cta">Обсудить проект</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <h1>Сайт, который приводит клиентов, — <br>а не просто «висит в интернете»</h1>
+    <p class="sub">Делаю лендинги и сайты для малого бизнеса: быстро, по фиксированной цене и с полным погружением в вашу задачу. Вы получаете готовый сайт, а не «полуготовый проект с кучей вопросов».</p>
+    <a class="btn btn-main" href="#cta">Получить расчёт за 15 минут</a>
+    <div class="tags">
+      <div class="tag">⚡ от 7 дней</div>
+      <div class="tag">💰 от 15 000 ₽</div>
+      <div class="tag">📱 адаптив под телефоны</div>
+      <div class="tag">🔧 поддержка после запуска</div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <h2>Что я делаю</h2>
+    <div class="grid g3">
+      <div class="card">
+        <h3>🚀 Лендинг</h3>
+        <p class="muted">Одна страница, заточенная под продажу: оффер, выгоды, отзывы, форма заявки. Идеален для рекламы и быстрого старта.</p>
+        <div class="price">от 15 000 ₽</div>
+        <ul>
+          <li>прототип и структура под вашу нишу</li>
+          <li>адаптив под все экраны</li>
+          <li>подключение заявок в Telegram</li>
+          <li>срок — от 7 дней</li>
+        </ul>
+      </div>
+      <div class="card pop">
+        <div class="badge">Хит</div>
+        <h3>🏢 Многостраничный сайт</h3>
+        <p class="muted">Каталог услуг, страницы компании, блог — сайт, который растёт вместе с бизнесом и работает на доверие.</p>
+        <div class="price">от 30 000 ₽</div>
+        <ul>
+          <li>5–15 страниц с логичной навигацией</li>
+          <li>базовое SEO: заголовки, скорость, мета</li>
+          <li>админка для правок без программиста</li>
+          <li>срок — от 14 дней</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>🛠 Доработка и правки</h3>
+        <p class="muted">Уже есть сайт, но он не продаёт или выглядит как в 2012-м? Довожу до ума без полного переделывания.</p>
+        <div class="price">от 5 000 ₽</div>
+        <ul>
+          <li>аудит и список улучшений</li>
+          <li>ускорение загрузки</li>
+          <li>правки дизайна и текстов</li>
+          <li>срок — от 2 дней</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="steps">
+  <div class="wrap">
+    <h2>Как проходит работа</h2>
+    <div class="steps">
+      <div class="step"><h3>Созвон или переписка — 15 минут</h3><p>Вы рассказываете про бизнес и цель, я задаю вопросы и говорю вилку цены и сроков. Бесплатно и без давления.</p></div>
+      <div class="step"><h3>Прототип и фиксация цены</h3><p>Показываю структуру будущего сайта и текстовое описание каждого блока. Цена фиксируется договорённостью — не растёт по ходу.</p></div>
+      <div class="step"><h3>Разработка и показ</h3><p>Собираю сайт, показываю на реальном адресе. Вы смотрите с телефона и компьютера, вносим правки.</p></div>
+      <div class="step"><h3>Запуск и передача</h3><p>Публикую сайт, подключаю домен, заявки приходят вам в мессенджер. Остаётся инструкция: как менять цены и тексты самому.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Почему заказывают мне</h2>
+    <div class="grid g2">
+      <div class="card"><h3>💬 Говорю на понятном языке</h3><p class="muted">Без «интегрируем фронтенд с грид-системой». Объясняю, что и зачем делаю, и что это даст бизнесу.</p></div>
+      <div class="card"><h3>⏱ Сроки как договаривались</h3><p class="muted">Называю реалистичную дату — и держу её. Задержки возможны только по вашей инициативе.</p></div>
+      <div class="card"><h3>📦 Сайт полностью ваш</h3><p class="muted">Код, домен, хостинг — на вас. Не привязываю к себе: уедете с любым другим специалистом без проблем.</p></div>
+      <div class="card"><h3>🤝 Не пропадаю после запуска</h3><p class="muted">Первый месяц мелких правок — бесплатно. Если что-то сломалось — напишите, отвечу быстро.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="cta">
+  <div class="wrap">
+    <div class="cta">
+      <h2>Обсудим ваш проект?</h2>
+      <p class="muted">Расскажите в двух словах, что нужно, — пришлю оценку по цене и срокам. Это ни к чему не обязывает.</p>
+      <div class="btns">
+        <a class="btn btn-main" href="https://t.me/ВАШ_ТЕЛЕГРАМ">Написать в Telegram</a>
+        <a class="btn btn-ghost" href="tel:+7XXXXXXXXXX">Позвонить</a>
+      </div>
+      <p class="muted" style="margin-top:16px;font-size:14px">Отвечаю в течение пары часов в рабочее время</p>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <h2>Частые вопросы</h2>
+    <details open><summary>Сколько стоит лендинг?</summary><p>Стартовая вилка — от 15 000 ₽. Точная цена зависит от количества блоков, наличия текстов и того, нужен ли дизайн с нуля. После короткого разговора называю конкретную цифру.</p></details>
+    <details><summary>Что от меня нужно на старте?</summary><p>Понимание, что продаёте и кому, плюс всё, что уже есть: фото, логотип, прайс. Тексты могу написать сам — это входит в работу.</p></details>
+    <details><summary>А домен и хостинг?</summary><p>Подскажу, где недорого купить, и всё подключу сам. Расходы — обычно 300–1500 ₽ в год — оплачиваете напрямую, без наценки с моей стороны.</p></details>
+    <details><summary>Смогу ли я сам менять тексты и цены?</summary><p>Да. На запуске даю короткую видеоинструкцию, как править тексты без программиста.</p></details>
+    <details><summary>А если я не из вашего города?</summary><p>Не проблема: вся коммуникация — в мессенджерах и по видеозвонку. Работаю с клиентами по всей стране.</p></details>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    Имя Фамилия · разработка сайтов и лендингов · <a href="https://t.me/ВАШ_ТЕЛЕГРАМ">Telegram</a> · <a href="mailto:you@mail.ru">you@mail.ru</a><br>
+    © 2026
+  </div>
+</footer>
+
+</body>
+</html>
